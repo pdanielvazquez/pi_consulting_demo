@@ -1,0 +1,532 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presentación Ejecutiva — P.I. Consulting Free Mind</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cyan-accent': '#00A3C4',
+        'emerald-accent': '#02876F',
+        'cta-orange': '#C2410C',
+        'cta-orange-hover': '#9A3412',
+        'light-primary': '#002554',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0B3B78',
+        'light-on-primary-container': '#D7E2FF',
+        'light-secondary': '#006B58',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8CF2D6',
+        'light-on-secondary-container': '#00382D',
+        'light-tertiary': '#002B35',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004251',
+        'light-on-tertiary-container': '#B3EBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#1A1B20',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#DAD9DF',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F9',
+        'light-surface-container': '#EEEDF3',
+        'light-surface-container-high': '#E8E7ED',
+        'light-surface-container-highest': '#E2E2E8',
+        'light-on-surface': '#1A1B20',
+        'light-surface-variant': '#DFE2EE',
+        'light-on-surface-variant': '#434750',
+        'light-outline': '#737781',
+        'light-outline-variant': '#C3C6D2',
+        'light-inverse-surface': '#2F3035',
+        'light-inverse-on-surface': '#F1F0F6',
+        'light-inverse-primary': '#ABC7FF',
+        'dark-primary': '#ABC7FF',
+        'dark-on-primary': '#002F66',
+        'dark-primary-container': '#0B3B78',
+        'dark-on-primary-container': '#D7E2FF',
+        'dark-secondary': '#72D9BD',
+        'dark-on-secondary': '#00382D',
+        'dark-secondary-container': '#35A188',
+        'dark-on-secondary-container': '#000705',
+        'dark-tertiary': '#5CD5F8',
+        'dark-on-tertiary': '#003642',
+        'dark-tertiary-container': '#004251',
+        'dark-on-tertiary-container': '#B3EBFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121317',
+        'dark-on-background': '#E2E2E8',
+        'dark-surface': '#121317',
+        'dark-surface-dim': '#121317',
+        'dark-surface-bright': '#38393E',
+        'dark-surface-container-lowest': '#0C0E12',
+        'dark-surface-container-low': '#1A1B20',
+        'dark-surface-container': '#1E2024',
+        'dark-surface-container-high': '#282A2E',
+        'dark-surface-container-highest': '#333539',
+        'dark-on-surface': '#E2E2E8',
+        'dark-surface-variant': '#434750',
+        'dark-on-surface-variant': '#C3C6D2',
+        'dark-outline': '#8D909B',
+        'dark-outline-variant': '#434750',
+        'dark-inverse-surface': '#E2E2E8',
+        'dark-inverse-on-surface': '#2F3035',
+        'dark-inverse-primary': '#385E9D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Red Hat Display"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased p-gutter-lg">
+
+  <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+
+    <!-- SLIDE 1: PORTADA -->
+    <section class="relative w-full min-h-[720px] rounded-xl bg-light-surface-bright shadow-lg overflow-hidden border border-light-outline-variant/40 flex flex-col justify-between p-gutter-xl">
+      <!-- Dynamic Blue & Grey Diagonal Geometry -->
+      <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 1280 720" preserveAspectRatio="none" aria-hidden="true">
+        <polygon points="0,0 185,0 35,720 0,720" class="fill-light-primary"></polygon>
+        <polygon points="205,0 245,0 95,720 55,720" class="fill-light-outline-variant"></polygon>
+        <polygon points="262,0 282,0 132,720 112,720" class="fill-light-primary-container"></polygon>
+        <polygon points="0,570 1280,570 1280,720 0,720" class="fill-light-surface-container-low"></polygon>
+        <polygon points="880,570 1280,570 1280,720 810,720" class="fill-light-primary-container"></polygon>
+      </svg>
+
+      <!-- Top Bar -->
+      <header class="relative z-10 flex items-center justify-between pl-72">
+        <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-primary/10 border border-light-primary/20 text-light-primary">
+          <span class="font-label text-label-sm">PRESENTACIÓN EJECUTIVA</span>
+        </div>
+        <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">01 / 06</span>
+      </header>
+
+      <!-- Main Cover Content -->
+      <div class="relative z-10 grid grid-cols-12 gap-gutter-xl items-center pl-72">
+        <div class="col-span-7 flex flex-col items-start gap-gutter-lg">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4ODAgMjgwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8ZGVmcz4KICAgIAogICAgPGxpbmVhckdyYWRpZW50IGlkPSJpY29uR3JhZCIgeDE9IjAlIiB5MT0iMTAlIiB4Mj0iOTAlIiB5Mj0iOTAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzAwRTVDMyIgLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI0NSUiIHN0b3AtY29sb3I9IiMwMDk1RDkiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBCMjI4QyIgLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CgogICAgCiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImhhbmRzR3JhZCIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMzRkUwRDAiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iNjAlIiBzdG9wLWNvbG9yPSIjMUU4OEU1IiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMxNTQ1QjMiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KCiAgCiAgCgogIAogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwLCAyMikiPgogICAgCiAgICA8cGF0aCBkPSJNIDQyIDEzMCAKICAgICAgICAgICAgIEMgMzAgODUsIDY1IDM1LCAxMTggMzIgCiAgICAgICAgICAgICBDIDE0NSAzMCwgMTcwIDQwLCAxODggNTYgCiAgICAgICAgICAgICBMIDE5OCA0NCAKICAgICAgICAgICAgIEwgMjA0IDgyIAogICAgICAgICAgICAgTCAxNjUgNzggCiAgICAgICAgICAgICBMIDE3NCA2OCAKICAgICAgICAgICAgIEMgMTU5IDU1LCAxMzggNDgsIDExOCA1MCAKICAgICAgICAgICAgIEMgNzggNTMsIDUyIDg4LCA2MCAxMjQgWiIgZmlsbD0idXJsKCNpY29uR3JhZCkiIC8+CgogICAgCiAgICA8cGF0aCBkPSJNIDIwNiAxMDUgCiAgICAgICAgICAgICBDIDIxOCAxNTIsIDE4MiAyMDIsIDEyOCAyMDUgCiAgICAgICAgICAgICBDIDEwMCAyMDcsIDc0IDE5NiwgNTYgMTc5IAogICAgICAgICAgICAgTCA0NiAxOTEgCiAgICAgICAgICAgICBMIDQwIDE1MyAKICAgICAgICAgICAgIEwgNzkgMTU3IAogICAgICAgICAgICAgTCA3MCAxNjcgCiAgICAgICAgICAgICBDIDg1IDE4MCwgMTA2IDE4NywgMTI3IDE4NSAKICAgICAgICAgICAgIEMgMTY3IDE4MiwgMTk0IDE0NywgMTg2IDExMCBaIiBmaWxsPSJ1cmwoI2ljb25HcmFkKSIgLz4KCiAgICAKICAgIDxnIGZpbGw9InVybCgjaGFuZHNHcmFkKSI+CiAgICAgIAogICAgICA8cGF0aCBkPSJNIDE5MiA5MiBMIDE1NSA5MiBDIDE0NSA5MiwgMTM4IDg1LCAxMjggODUgQyAxMTggODUsIDEwOCA5NCwgMTAwIDEwMSBDIDk1IDEwNSwgOTggMTEyLCAxMDQgMTExIEMgMTEyIDEwOSwgMTIwIDEwMiwgMTI3IDEwMiBMIDE2NSAxNDAgQyAxNzAgMTQ1LCAxNzggMTM4LCAxNzMgMTMyIEwgMTQ2IDEwNSBMIDE5MiAxMDUgWiIgLz4KICAgICAgCiAgICAgIAogICAgICA8cGF0aCBkPSJNIDU0IDk2IEwgOTIgOTYgTCA4OCAxMDMgQyA4MyAxMTEsIDg4IDEyMSwgOTggMTIwIEMgMTA3IDExOSwgMTE1IDExMiwgMTIzIDExMiBMIDE2MiAxNTAgQyAxNjYgMTU0LCAxNjEgMTYyLCAxNTUgMTU5IEMgMTUxIDE1NywgMTQ4IDE1NCwgMTQ4IDE1NCBDIDE1MSAxNTksIDE0NSAxNjYsIDEzOSAxNjMgTCAxMzMgMTU4IEMgMTM2IDE2MywgMTMwIDE3MCwgMTI0IDE2NiBMIDExOCAxNjEgQyAxMjAgMTY2LCAxMTQgMTcyLCAxMDggMTY4IEwgNzIgMTM0IEwgNTQgMTM0IFoiIC8+CiAgICAgIAogICAgICAKICAgICAgPHJlY3QgeD0iNzQiIHk9IjE0MiIgd2lkdGg9IjExIiBoZWlnaHQ9IjE2IiByeD0iNS41IiB0cmFuc2Zvcm09InJvdGF0ZSg0MiA3OSAxNTApIiAvPgogICAgICA8cmVjdCB4PSI4MyIgeT0iMTUwIiB3aWR0aD0iMTEiIGhlaWdodD0iMTYiIHJ4PSI1LjUiIHRyYW5zZm9ybT0icm90YXRlKDQyIDg4IDE1OCkiIC8+CiAgICAgIDxyZWN0IHg9IjkyIiB5PSIxNTgiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxNiIgcng9IjUuNSIgdHJhbnNmb3JtPSJyb3RhdGUoNDIgOTcgMTY2KSIgLz4KICAgICAgPHJlY3QgeD0iMTAxIiB5PSIxNjYiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxNSIgcng9IjUuNSIgdHJhbnNmb3JtPSJyb3RhdGUoNDIgMTA2IDE3MykiIC8+CiAgICA8L2c+CiAgPC9nPgoKICAKICA8bGluZSB4MT0iMjgwIiB5MT0iNDUiIHgyPSIyODAiIHkyPSIyMzUiIHN0cm9rZT0iIzBCMjI4QyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+CgogIAogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMyMCwgNDUpIj4KICAgIAogICAgPHBhdGggZD0iTSAzODUgNjggCiAgICAgICAgICAgICBDIDQ0NSA2OCwgNDgwIDExMiwgNDYwIDE1OCAKICAgICAgICAgICAgIEMgNDQwIDIwMiwgMzc1IDIyNCwgMzE1IDIwOCAKICAgICAgICAgICAgIEMgMzY1IDIxNSwgNDIyIDE5MiwgNDQwIDE1MiAKICAgICAgICAgICAgIEMgNDU2IDExNSwgNDI4IDc2LCAzODUgNjggWiIgZmlsbD0iI0M3QzlDQyIgLz4KCiAgICAKICAgIDxwYXRoIGQ9Ik0gMTkyIDExNSAKICAgICAgICAgICAgIEMgMTgyIDE0OCwgMjI4IDE2OCwgMzA4IDE1OCAKICAgICAgICAgICAgIEMgMzkyIDE0OCwgNDY4IDEwNiwgNDYyIDc0IAogICAgICAgICAgICAgQyA0NTggNTYsIDQzNCA0OCwgNDA1IDQ5IAogICAgICAgICAgICAgQyA0MjggNTIsIDQ0NSA2MCwgNDQ3IDc0IAogICAgICAgICAgICAgQyA0NTIgMTAyLCAzODIgMTM4LCAzMDUgMTQ3IAogICAgICAgICAgICAgQyAyMzUgMTU1LCAxOTQgMTM5LCAxOTggMTE1IFoiIGZpbGw9IiMwNjEyN0EiIC8+CgogICAgCiAgICA8Y2lyY2xlIGN4PSIyOTAiIGN5PSIxNTMiIHI9IjE0IiBmaWxsPSIjMDYxMjdBIiAvPgoKICAgIAogICAgPHRleHQgeD0iMCIgeT0iNzUiIGZvbnQtZmFtaWx5PSImIzM5O1NlZ29lIFVJJiMzOTssICYjMzk7VHJlYnVjaGV0IE1TJiMzOTssICYjMzk7SGVsdmV0aWNhIE5ldWUmIzM5OywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNjIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSItMSIgZmlsbD0iIzA2MTI3QSI+UC5JLiBDb25zdWx0aW5nPC90ZXh0PgoKICAgIAogICAgPHRleHQgeD0iODAiIHk9IjExNCIgZm9udC1mYW1pbHk9IiYjMzk7U2Vnb2UgVUkmIzM5OywgJiMzOTtIZWx2ZXRpY2EgTmV1ZSYjMzk7LCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNSIgZm9udC13ZWlnaHQ9IjUwMCIgbGV0dGVyLXNwYWNpbmc9IjciIGZpbGw9IiMwMDY2QjIiPkZSRUUgTUlORDwvdGV4dD4KICA8L2c+Cjwvc3ZnPg==" alt="P.I. Consulting Free Mind" class="h-20 w-auto object-contain">
+          <h1 class="font-display text-display-lg text-light-primary text-balance">
+            Ingeniería productiva, talento certificado y protección intelectual.
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-xl text-pretty">
+            Soluciones integrales para la industria manufacturera y empresas en expansión: optimización operativa, formación continua y resguardo estratégico de propiedad industrial.
+          </p>
+        </div>
+        <div class="col-span-5">
+          <div class="p-gutter-sm rounded-xl bg-light-surface-container-lowest/90 backdrop-blur-xl border border-light-outline-variant/50 shadow-lg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA93TH9CLPlHuju2fiJ0KToux1G38yp8UaMeoM3v0p8FLJoz1KKErXAh9w5u-Ar9SeqZxxJ2FOk4607TM0mikXAEtAiGVVGIvS7kF5RLbbGQ2X439Bli44JXbozXaLSkbJU7JudcInbI80cndZB_eExguXa1LShuWTe_wkjWMEb-KN0JrxFazWzxAG_W9pz4lZkXJU2sphnD4N4akBzsk0djjOy45_cqkwx2nuJNpvUbHGXND3E5ShPt_Y" alt="Plataforma analítica y cuaderno corporativo P.I. Consulting" class="w-full h-72 object-cover rounded-lg">
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Strip -->
+      <footer class="relative z-10 flex items-center justify-between pl-72 pt-gutter-md">
+        <span class="font-body text-body-sm text-light-on-surface-variant">
+          Consultoría Industrial · Formación · Propiedad Intelectual
+        </span>
+        <span class="font-label text-label-lg text-light-on-primary">
+          P.I. Consulting — Free Mind
+        </span>
+      </footer>
+    </section>
+
+    <!-- SLIDE 2: QUIÉNES SOMOS Y ENFOQUE -->
+    <section class="relative w-full min-h-[720px] rounded-xl bg-light-surface-bright shadow-lg overflow-hidden border border-light-outline-variant/40 flex flex-col justify-between p-gutter-xl">
+      <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 1280 720" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M 0 580 L 340 580 Q 410 580 445 650 L 480 720 L 0 720 Z" class="fill-light-primary"></path>
+        <path d="M 800 720 L 850 630 Q 890 580 960 580 L 1280 580 L 1280 720 Z" class="fill-light-surface-container-high"></path>
+        <polygon points="1160,0 1280,0 1280,260 1050,0" class="fill-light-primary-container"></polygon>
+      </svg>
+
+      <header class="relative z-10 flex items-center justify-between">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4ODAgMjgwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8ZGVmcz4KICAgIAogICAgPGxpbmVhckdyYWRpZW50IGlkPSJpY29uR3JhZCIgeDE9IjAlIiB5MT0iMTAlIiB4Mj0iOTAlIiB5Mj0iOTAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzAwRTVDMyIgLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI0NSUiIHN0b3AtY29sb3I9IiMwMDk1RDkiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBCMjI4QyIgLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CgogICAgCiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImhhbmRzR3JhZCIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMzRkUwRDAiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iNjAlIiBzdG9wLWNvbG9yPSIjMUU4OEU1IiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMxNTQ1QjMiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KCiAgCiAgCgogIAogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwLCAyMikiPgogICAgCiAgICA8cGF0aCBkPSJNIDQyIDEzMCAKICAgICAgICAgICAgIEMgMzAgODUsIDY1IDM1LCAxMTggMzIgCiAgICAgICAgICAgICBDIDE0NSAzMCwgMTcwIDQwLCAxODggNTYgCiAgICAgICAgICAgICBMIDE5OCA0NCAKICAgICAgICAgICAgIEwgMjA0IDgyIAogICAgICAgICAgICAgTCAxNjUgNzggCiAgICAgICAgICAgICBMIDE3NCA2OCAKICAgICAgICAgICAgIEMgMTU5IDU1LCAxMzggNDgsIDExOCA1MCAKICAgICAgICAgICAgIEMgNzggNTMsIDUyIDg4LCA2MCAxMjQgWiIgZmlsbD0idXJsKCNpY29uR3JhZCkiIC8+CgogICAgCiAgICA8cGF0aCBkPSJNIDIwNiAxMDUgCiAgICAgICAgICAgICBDIDIxOCAxNTIsIDE4MiAyMDIsIDEyOCAyMDUgCiAgICAgICAgICAgICBDIDEwMCAyMDcsIDc0IDE5NiwgNTYgMTc5IAogICAgICAgICAgICAgTCA0NiAxOTEgCiAgICAgICAgICAgICBMIDQwIDE1MyAKICAgICAgICAgICAgIEwgNzkgMTU3IAogICAgICAgICAgICAgTCA3MCAxNjcgCiAgICAgICAgICAgICBDIDg1IDE4MCwgMTA2IDE4NywgMTI3IDE4NSAKICAgICAgICAgICAgIEMgMTY3IDE4MiwgMTk0IDE0NywgMTg2IDExMCBaIiBmaWxsPSJ1cmwoI2ljb25HcmFkKSIgLz4KCiAgICAKICAgIDxnIGZpbGw9InVybCgjaGFuZHNHcmFkKSI+CiAgICAgIAogICAgICA8cGF0aCBkPSJNIDE5MiA5MiBMIDE1NSA5MiBDIDE0NSA5MiwgMTM4IDg1LCAxMjggODUgQyAxMTggODUsIDEwOCA5NCwgMTAwIDEwMSBDIDk1IDEwNSwgOTggMTEyLCAxMDQgMTExIEMgMTEyIDEwOSwgMTIwIDEwMiwgMTI3IDEwMiBMIDE2NSAxNDAgQyAxNzAgMTQ1LCAxNzggMTM4LCAxNzMgMTMyIEwgMTQ2IDEwNSBMIDE5MiAxMDUgWiIgLz4KICAgICAgCiAgICAgIAogICAgICA8cGF0aCBkPSJNIDU0IDk2IEwgOTIgOTYgTCA4OCAxMDMgQyA4MyAxMTEsIDg4IDEyMSwgOTggMTIwIEMgMTA3IDExOSwgMTE1IDExMiwgMTIzIDExMiBMIDE2MiAxNTAgQyAxNjYgMTU0LCAxNjEgMTYyLCAxNTUgMTU5IEMgMTUxIDE1NywgMTQ4IDE1NCwgMTQ4IDE1NCBDIDE1MSAxNTksIDE0NSAxNjYsIDEzOSAxNjMgTCAxMzMgMTU4IEMgMTM2IDE2MywgMTMwIDE3MCwgMTI0IDE2NiBMIDExOCAxNjEgQyAxMjAgMTY2LCAxMTQgMTcyLCAxMDggMTY4IEwgNzIgMTM0IEwgNTQgMTM0IFoiIC8+CiAgICAgIAogICAgICAKICAgICAgPHJlY3QgeD0iNzQiIHk9IjE0MiIgd2lkdGg9IjExIiBoZWlnaHQ9IjE2IiByeD0iNS41IiB0cmFuc2Zvcm09InJvdGF0ZSg0MiA3OSAxNTApIiAvPgogICAgICA8cmVjdCB4PSI4MyIgeT0iMTUwIiB3aWR0aD0iMTEiIGhlaWdodD0iMTYiIHJ4PSI1LjUiIHRyYW5zZm9ybT0icm90YXRlKDQyIDg4IDE1OCkiIC8+CiAgICAgIDxyZWN0IHg9IjkyIiB5PSIxNTgiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxNiIgcng9IjUuNSIgdHJhbnNmb3JtPSJyb3RhdGUoNDIgOTcgMTY2KSIgLz4KICAgICAgPHJlY3QgeD0iMTAxIiB5PSIxNjYiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxNSIgcng9IjUuNSIgdHJhbnNmb3JtPSJyb3RhdGUoNDIgMTA2IDE3MykiIC8+CiAgICA8L2c+CiAgPC9nPgoKICAKICA8bGluZSB4MT0iMjgwIiB5MT0iNDUiIHgyPSIyODAiIHkyPSIyMzUiIHN0cm9rZT0iIzBCMjI4QyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+CgogIAogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMyMCwgNDUpIj4KICAgIAogICAgPHBhdGggZD0iTSAzODUgNjggCiAgICAgICAgICAgICBDIDQ0NSA2OCwgNDgwIDExMiwgNDYwIDE1OCAKICAgICAgICAgICAgIEMgNDQwIDIwMiwgMzc1IDIyNCwgMzE1IDIwOCAKICAgICAgICAgICAgIEMgMzY1IDIxNSwgNDIyIDE5MiwgNDQwIDE1MiAKICAgICAgICAgICAgIEMgNDU2IDExNSwgNDI4IDc2LCAzODUgNjggWiIgZmlsbD0iI0M3QzlDQyIgLz4KCiAgICAKICAgIDxwYXRoIGQ9Ik0gMTkyIDExNSAKICAgICAgICAgICAgIEMgMTgyIDE0OCwgMjI4IDE2OCwgMzA4IDE1OCAKICAgICAgICAgICAgIEMgMzkyIDE0OCwgNDY4IDEwNiwgNDYyIDc0IAogICAgICAgICAgICAgQyA0NTggNTYsIDQzNCA0OCwgNDA1IDQ5IAogICAgICAgICAgICAgQyA0MjggNTIsIDQ0NSA2MCwgNDQ3IDc0IAogICAgICAgICAgICAgQyA0NTIgMTAyLCAzODIgMTM4LCAzMDUgMTQ3IAogICAgICAgICAgICAgQyAyMzUgMTU1LCAxOTQgMTM5LCAxOTggMTE1IFoiIGZpbGw9IiMwNjEyN0EiIC8+CgogICAgCiAgICA8Y2lyY2xlIGN4PSIyOTAiIGN5PSIxNTMiIHI9IjE0IiBmaWxsPSIjMDYxMjdBIiAvPgoKICAgIAogICAgPHRleHQgeD0iMCIgeT0iNzUiIGZvbnQtZmFtaWx5PSImIzM5O1NlZ29lIFVJJiMzOTssICYjMzk7VHJlYnVjaGV0IE1TJiMzOTssICYjMzk7SGVsdmV0aWNhIE5ldWUmIzM5OywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNjIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSItMSIgZmlsbD0iIzA2MTI3QSI+UC5JLiBDb25zdWx0aW5nPC90ZXh0PgoKICAgIAogICAgPHRleHQgeD0iODAiIHk9IjExNCIgZm9udC1mYW1pbHk9IiYjMzk7U2Vnb2UgVUkmIzM5OywgJiMzOTtIZWx2ZXRpY2EgTmV1ZSYjMzk7LCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNSIgZm9udC13ZWlnaHQ9IjUwMCIgbGV0dGVyLXNwYWNpbmc9IjciIGZpbGw9IiMwMDY2QjIiPkZSRUUgTUlORDwvdGV4dD4KICA8L2c+Cjwvc3ZnPg==" alt="P.I. Consulting Free Mind" class="h-10 w-auto object-contain">
+        <span class="font-label text-label-sm text-light-on-primary bg-light-primary px-gutter-md py-gutter-xs rounded-full tabular-nums">02 / 06</span>
+      </header>
+
+      <div class="relative z-10 grid grid-cols-12 gap-gutter-xl items-center my-auto py-gutter-lg">
+        <div class="col-span-5 flex flex-col gap-gutter-md">
+          <span class="inline-flex self-start px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">
+            QUIÉNES SOMOS
+          </span>
+          <h2 class="font-headline text-headline-lg text-light-primary text-balance">
+            Aliado técnico y estratégico para la competitividad industrial
+          </h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            En <strong class="text-light-primary">P.I. Consulting — Free Mind</strong> integramos ingeniería de planta, desarrollo de competencias laborales y asesoría especializada en propiedad intelectual bajo un mismo acompañamiento ejecutivo.
+          </p>
+        </div>
+
+        <div class="col-span-7 grid grid-cols-2 gap-gutter-lg">
+          <article class="p-gutter-lg rounded-xl bg-light-surface-container-lowest/90 backdrop-blur-xl border border-light-outline-variant/50 shadow-md flex flex-col gap-gutter-sm">
+            <div class="w-11 h-11 rounded-lg bg-light-primary/10 text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">target</span>
+            </div>
+            <h3 class="font-headline text-headline-md text-light-primary">Propósito</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Convertir la mejora productiva, la capacitación continua y la protección de activos intangibles en ventajas medibles para cada empresa.
+            </p>
+          </article>
+
+          <article class="p-gutter-lg rounded-xl bg-light-surface-container-lowest/90 backdrop-blur-xl border border-light-outline-variant/50 shadow-md flex flex-col gap-gutter-sm">
+            <div class="w-11 h-11 rounded-lg bg-light-primary-container/10 text-light-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">architecture</span>
+            </div>
+            <h3 class="font-headline text-headline-md text-light-primary">Metodología</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Diagnóstico en piso, diseño de soluciones a la medida, evaluación objetiva de talento y vinculación directa con el ecosistema industrial.
+            </p>
+          </article>
+        </div>
+      </div>
+
+      <footer class="relative z-10 flex items-center justify-between pt-gutter-sm">
+        <span class="font-label text-label-sm text-light-on-primary">P.I. CONSULTING · FREE MIND</span>
+        <span class="font-body text-body-sm text-light-on-surface-variant">5 líneas especializadas de servicio</span>
+      </footer>
+    </section>
+
+    <!-- SLIDE 3: SERVICIOS PRINCIPALES (1, 2, 3) -->
+    <section class="relative w-full min-h-[720px] rounded-xl bg-light-surface-bright shadow-lg overflow-hidden border border-light-outline-variant/40 flex flex-col justify-between p-gutter-xl">
+      <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 1280 720" preserveAspectRatio="none" aria-hidden="true">
+        <polygon points="940,0 1280,0 1280,720 1120,720" class="fill-light-surface-container-low"></polygon>
+        <polygon points="1030,0 1130,0 1280,310 1280,460" class="fill-light-primary"></polygon>
+        <polygon points="1165,0 1205,0 1280,155 1280,225" class="fill-light-outline-variant"></polygon>
+      </svg>
+
+      <header class="relative z-10 flex items-center justify-between">
+        <div class="flex items-center gap-gutter-md">
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">
+            SERVICIOS PRINCIPALES
+          </span>
+          <h2 class="font-headline text-headline-md text-light-primary">
+            Operación manufacturera y desarrollo de competencias
+          </h2>
+        </div>
+        <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">03 / 06</span>
+      </header>
+
+      <div class="relative z-10 grid grid-cols-3 gap-gutter-lg my-auto py-gutter-md items-stretch">
+        <!-- Servicio 1 -->
+        <article class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-light-surface-container-lowest/90 backdrop-blur-xl border border-light-outline-variant/50 shadow-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAPGMMzp6l2CnjIAFA60vei6ueUU_7BRNirSLmUvyKPukaJblWQeKu9tS3_yGHXkvYzY4c1dLZRjZUa62Iq1o0aavQzSm5Uf2gydBwaPHvGoQJziFlDLuUN6WCkGaMD0Ke3Nocwp-1AHn8yHe7bMZKJHwIsDpuOm9iXEf_jFvML3Zr3YCIvbgpC2uYt5bwWyWspDJpYIJB2tAmai3TQfYsV_84qFnij6c2MSQVLILEJSgy3y4ff-c1a3qUyiD3RKzwE" alt="Mejora productiva manufacturera" class="w-full h-44 object-cover rounded-lg">
+            <span class="inline-flex self-start px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 border border-light-primary/20 text-light-primary font-label text-label-sm">
+              SERVICIO 1
+            </span>
+            <h3 class="font-title text-title-lg text-light-primary text-balance">
+              Consultoría, ingeniería y desarrollo de proyectos de mejora productiva para la industria manufacturera
+            </h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+              Optimización de líneas de producción, reducción de mermas e ingeniería de procesos orientada a resultados en planta.
+            </p>
+          </div>
+        </article>
+
+        <!-- Servicio 2 -->
+        <article class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-light-surface-container-lowest/90 backdrop-blur-xl border border-light-outline-variant/50 shadow-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAufGfVju-Ow9Jdd9FKQ6bM_xr1PZrFjNIEIZGZCkg7NbyTXJUrqdaRd1ji07wOGwUt98XR334yXnakr4WUJC-3oAtQ_ewrn2U68mek8HK4thFaT8wE9iOiIogP8uyH9L8CkWBRvlacWJ8EprCsG5vPHaLCqeUJSWdZyxIUKpDfy-8NVG1WPMDkQtkuZZMpAJv7CeqiFbiZngqW58sZ0DE7UgFOLgH50C3bFBNli7Mu9TvmC750bEe7FSlS6g" alt="Formación y educación continua" class="w-full h-44 object-cover rounded-lg">
+            <span class="inline-flex self-start px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 border border-light-primary/20 text-light-primary font-label text-label-sm">
+              SERVICIO 2
+            </span>
+            <h3 class="font-title text-title-lg text-light-primary text-balance">
+              Diseño y desarrollo de programas de formación y educación continua
+            </h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+              Planes de capacitación técnica y actualización profesional alineados a los retos operativos de tu organización.
+            </p>
+          </div>
+        </article>
+
+        <!-- Servicio 3 -->
+        <article class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-light-surface-container-lowest/90 backdrop-blur-xl border border-light-outline-variant/50 shadow-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCT86uzn8dnKfdJRmh77BqQcqrvgMqV8uJZYFV84FZhSafojvK_7SmNq_OIirey3ShZoXjeyFZ_8cIOuVCvRJ1C2a6zsdnLPYDMEwY0HivDoa3lGmFTia3iEhaA7bY5lNi67e0FJe-j1uTlKTn7wjpw0cabSW8U8gHanstJaBm-AhDmF3wQu6SUIQbSUeMD6tPPtW4EfdpZhHMq20gMrx2jfKPDzW5BJ6fMOk9Zn_anR1j9B4JxqknQitdM4k2hYRQ" alt="Evaluación de competencias laborales" class="w-full h-44 object-cover rounded-lg">
+            <span class="inline-flex self-start px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 border border-light-primary/20 text-light-primary font-label text-label-sm">
+              SERVICIO 3
+            </span>
+            <h3 class="font-title text-title-lg text-light-primary text-balance">
+              Diagnóstico, planeación y evaluación de competencias laborales
+            </h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+              Medición objetiva de habilidades en el puesto de trabajo, detección de brechas y rutas claras de acreditación.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <footer class="relative z-10 flex items-center justify-between pt-gutter-sm">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4ODAgMjgwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8ZGVmcz4KICAgIAogICAgPGxpbmVhckdyYWRpZW50IGlkPSJpY29uR3JhZCIgeDE9IjAlIiB5MT0iMTAlIiB4Mj0iOTAlIiB5Mj0iOTAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzAwRTVDMyIgLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI0NSUiIHN0b3AtY29sb3I9IiMwMDk1RDkiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBCMjI4QyIgLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CgogICAgCiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImhhbmRzR3JhZCIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMzRkUwRDAiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iNjAlIiBzdG9wLWNvbG9yPSIjMUU4OEU1IiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMxNTQ1QjMiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KCiAgCiAgCgogIAogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwLCAyMikiPgogICAgCiAgICA8cGF0aCBkPSJNIDQyIDEzMCAKICAgICAgICAgICAgIEMgMzAgODUsIDY1IDM1LCAxMTggMzIgCiAgICAgICAgICAgICBDIDE0NSAzMCwgMTcwIDQwLCAxODggNTYgCiAgICAgICAgICAgICBMIDE5OCA0NCAKICAgICAgICAgICAgIEwgMjA0IDgyIAogICAgICAgICAgICAgTCAxNjUgNzggCiAgICAgICAgICAgICBMIDE3NCA2OCAKICAgICAgICAgICAgIEMgMTU5IDU1LCAxMzggNDgsIDExOCA1MCAKICAgICAgICAgICAgIEMgNzggNTMsIDUyIDg4LCA2MCAxMjQgWiIgZmlsbD0idXJsKCNpY29uR3JhZCkiIC8+CgogICAgCiAgICA8cGF0aCBkPSJNIDIwNiAxMDUgCiAgICAgICAgICAgICBDIDIxOCAxNTIsIDE4MiAyMDIsIDEyOCAyMDUgCiAgICAgICAgICAgICBDIDEwMCAyMDcsIDc0IDE5NiwgNTYgMTc5IAogICAgICAgICAgICAgTCA0NiAxOTEgCiAgICAgICAgICAgICBMIDQwIDE1MyAKICAgICAgICAgICAgIEwgNzkgMTU3IAogICAgICAgICAgICAgTCA3MCAxNjcgCiAgICAgICAgICAgICBDIDg1IDE4MCwgMTA2IDE4NywgMTI3IDE4NSAKICAgICAgICAgICAgIEMgMTY3IDE4MiwgMTk0IDE0NywgMTg2IDExMCBaIiBmaWxsPSJ1cmwoI2ljb25HcmFkKSIgLz4KCiAgICAKICAgIDxnIGZpbGw9InVybCgjaGFuZHNHcmFkKSI+CiAgICAgIAogICAgICA8cGF0aCBkPSJNIDE5MiA5MiBMIDE1NSA5MiBDIDE0NSA5MiwgMTM4IDg1LCAxMjggODUgQyAxMTggODUsIDEwOCA5NCwgMTAwIDEwMSBDIDk1IDEwNSwgOTggMTEyLCAxMDQgMTExIEMgMTEyIDEwOSwgMTIwIDEwMiwgMTI3IDEwMiBMIDE2NSAxNDAgQyAxNzAgMTQ1LCAxNzggMTM4LCAxNzMgMTMyIEwgMTQ2IDEwNSBMIDE5MiAxMDUgWiIgLz4KICAgICAgCiAgICAgIAogICAgICA8cGF0aCBkPSJNIDU0IDk2IEwgOTIgOTYgTCA4OCAxMDMgQyA4MyAxMTEsIDg4IDEyMSwgOTggMTIwIEMgMTA3IDExOSwgMTE1IDExMiwgMTIzIDExMiBMIDE2MiAxNTAgQyAxNjYgMTU0LCAxNjEgMTYyLCAxNTUgMTU5IEMgMTUxIDE1NywgMTQ4IDE1NCwgMTQ4IDE1NCBDIDE1MSAxNTksIDE0NSAxNjYsIDEzOSAxNjMgTCAxMzMgMTU4IEMgMTM2IDE2MywgMTMwIDE3MCwgMTI0IDE2NiBMIDExOCAxNjEgQyAxMjAgMTY2LCAxMTQgMTcyLCAxMDggMTY4IEwgNzIgMTM0IEwgNTQgMTM0IFoiIC8+CiAgICAgIAogICAgICAKICAgICAgPHJlY3QgeD0iNzQiIHk9IjE0MiIgd2lkdGg9IjExIiBoZWlnaHQ9IjE2IiByeD0iNS41IiB0cmFuc2Zvcm09InJvdGF0ZSg0MiA3OSAxNTApIiAvPgogICAgICA8cmVjdCB4PSI4MyIgeT0iMTUwIiB3aWR0aD0iMTEiIGhlaWdodD0iMTYiIHJ4PSI1LjUiIHRyYW5zZm9ybT0icm90YXRlKDQyIDg4IDE1OCkiIC8+CiAgICAgIDxyZWN0IHg9IjkyIiB5PSIxNTgiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxNiIgcng9IjUuNSIgdHJhbnNmb3JtPSJyb3RhdGUoNDIgOTcgMTY2KSIgLz4KICAgICAgPHJlY3QgeD0iMTAxIiB5PSIxNjYiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxNSIgcng9IjUuNSIgdHJhbnNmb3JtPSJyb3RhdGUoNDIgMTA2IDE3MykiIC8+CiAgICA8L2c+CiAgPC9nPgoKICAKICA8bGluZSB4MT0iMjgwIiB5MT0iNDUiIHgyPSIyODAiIHkyPSIyMzUiIHN0cm9rZT0iIzBCMjI4QyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+CgogIAogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMyMCwgNDUpIj4KICAgIAogICAgPHBhdGggZD0iTSAzODUgNjggCiAgICAgICAgICAgICBDIDQ0NSA2OCwgNDgwIDExMiwgNDYwIDE1OCAKICAgICAgICAgICAgIEMgNDQwIDIwMiwgMzc1IDIyNCwgMzE1IDIwOCAKICAgICAgICAgICAgIEMgMzY1IDIxNSwgNDIyIDE5MiwgNDQwIDE1MiAKICAgICAgICAgICAgIEMgNDU2IDExNSwgNDI4IDc2LCAzODUgNjggWiIgZmlsbD0iI0M3QzlDQyIgLz4KCiAgICAKICAgIDxwYXRoIGQ9Ik0gMTkyIDExNSAKICAgICAgICAgICAgIEMgMTgyIDE0OCwgMjI4IDE2OCwgMzA4IDE1OCAKICAgICAgICAgICAgIEMgMzkyIDE0OCwgNDY4IDEwNiwgNDYyIDc0IAogICAgICAgICAgICAgQyA0NTggNTYsIDQzNCA0OCwgNDA1IDQ5IAogICAgICAgICAgICAgQyA0MjggNTIsIDQ0NSA2MCwgNDQ3IDc0IAogICAgICAgICAgICAgQyA0NTIgMTAyLCAzODIgMTM4LCAzMDUgMTQ3IAogICAgICAgICAgICAgQyAyMzUgMTU1LCAxOTQgMTM5LCAxOTggMTE1IFoiIGZpbGw9IiMwNjEyN0EiIC8+CgogICAgCiAgICA8Y2lyY2xlIGN4PSIyOTAiIGN5PSIxNTMiIHI9IjE0IiBmaWxsPSIjMDYxMjdBIiAvPgoKICAgIAogICAgPHRleHQgeD0iMCIgeT0iNzUiIGZvbnQtZmFtaWx5PSImIzM5O1NlZ29lIFVJJiMzOTssICYjMzk7VHJlYnVjaGV0IE1TJiMzOTssICYjMzk7SGVsdmV0aWNhIE5ldWUmIzM5OywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNjIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSItMSIgZmlsbD0iIzA2MTI3QSI+UC5JLiBDb25zdWx0aW5nPC90ZXh0PgoKICAgIAogICAgPHRleHQgeD0iODAiIHk9IjExNCIgZm9udC1mYW1pbHk9IiYjMzk7U2Vnb2UgVUkmIzM5OywgJiMzOTtIZWx2ZXRpY2EgTmV1ZSYjMzk7LCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNSIgZm9udC13ZWlnaHQ9IjUwMCIgbGV0dGVyLXNwYWNpbmc9IjciIGZpbGw9IiMwMDY2QjIiPkZSRUUgTUlORDwvdGV4dD4KICA8L2c+Cjwvc3ZnPg==" alt="P.I. Consulting Free Mind" class="h-8 w-auto object-contain">
+        <span class="font-body text-body-sm text-light-on-surface-variant">Portafolio Principal · 1, 2 y 3</span>
+      </footer>
+    </section>
+
+    <!-- SLIDE 4: SERVICIOS ESTRATÉGICOS (4, 5) -->
+    <section class="relative w-full min-h-[720px] rounded-xl bg-light-surface-bright shadow-lg overflow-hidden border border-light-outline-variant/40 flex flex-col justify-between p-gutter-xl">
+      <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 1280 720" preserveAspectRatio="none" aria-hidden="true">
+        <polygon points="0,0 180,0 40,720 0,720" class="fill-light-surface-container-high"></polygon>
+        <polygon points="1040,540 1280,320 1280,720 880,720" class="fill-light-primary"></polygon>
+        <polygon points="940,720 1280,410 1280,470 1005,720" class="fill-light-outline-variant"></polygon>
+      </svg>
+
+      <header class="relative z-10 flex items-center justify-between">
+        <div class="flex items-center gap-gutter-md">
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">
+            SERVICIOS ESTRATÉGICOS
+          </span>
+          <h2 class="font-headline text-headline-md text-light-primary">
+            Vinculación institucional y propiedad intelectual
+          </h2>
+        </div>
+        <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">04 / 06</span>
+      </header>
+
+      <div class="relative z-10 grid grid-cols-2 gap-gutter-xl my-auto py-gutter-md items-stretch">
+        <!-- Servicio 4 -->
+        <article class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-light-surface-container-lowest/90 backdrop-blur-xl border border-light-outline-variant/50 shadow-md">
+          <div class="flex flex-col gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD88PKJfNhZqW4qvpsncYgmHPLF11vrx9rjncAMu-BNItkTU40j3BM1xBnmw-t-XHWoJzW9uYfiU0WFUvgZlc3T1w-dWm0yamDc8A9N_RIPxLSNCco3_P9M5bDVNuN62cuM5T53-VKZ9BJpS3SqvyC2IewE4whsc3WJPnbLULUsWAfVnPJ2IhYYixUA3lzbqCIVeJ0QW36kTARwi6knkkPCQYHdC1U5DYPsoRVlGJ2EBd8vloluvloJm5kS" alt="Gestión y Vinculación Empresa - Industria" class="w-full h-52 object-cover rounded-lg">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 border border-light-primary/20 text-light-primary font-label text-label-sm">
+                SERVICIO 4
+              </span>
+              <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">hub</span>
+            </div>
+            <h3 class="font-headline text-headline-md text-light-primary">
+              Gestión y Vinculación Empresa - Industria
+            </h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Articulación efectiva entre empresas, cadenas de proveeduría, centros de investigación y actores clave del sector industrial para impulsar proyectos conjuntos y transferencia tecnológica.
+            </p>
+          </div>
+        </article>
+
+        <!-- Servicio 5 -->
+        <article class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-light-surface-container-lowest/90 backdrop-blur-xl border border-light-outline-variant/50 shadow-md">
+          <div class="flex flex-col gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB3VSRHndGqyvrf-C82jjA4Fa47hRtyhZeWMS8bioiFuZXyaYMVhXNlCJ4txEmporVMU-crDX0a68I-eYcB0Wquf5j_ZixIXFVjPy5X28ePibKrdIb1Hy-D8aotAOFkaqkqa65VV0PrfaU4IMDlU5E3PkzhJ_nrreu71mjggIO-zwSTBo2cCByEAbf5NTaRsFwiMK1WbFw4ABg6XZZvYotOh0RCMy79_1QGHUiVD-JST7TR4b4y" alt="Propiedad industrial, marcas, modelos y derechos de autor" class="w-full h-52 object-cover rounded-lg">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 border border-light-primary/20 text-light-primary font-label text-label-sm">
+                SERVICIO 5
+              </span>
+              <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">gavel</span>
+            </div>
+            <h3 class="font-headline text-headline-md text-light-primary text-balance">
+              Acompañamiento especializado en derechos de propiedad industrial, marcas, modelos industriales y derechos de autor
+            </h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Estrategia y acompañamiento integral para el registro, gestión y defensa de marcas, diseños, modelos industriales y derechos de autor.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <footer class="relative z-10 flex items-center justify-between pt-gutter-sm">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4ODAgMjgwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8ZGVmcz4KICAgIAogICAgPGxpbmVhckdyYWRpZW50IGlkPSJpY29uR3JhZCIgeDE9IjAlIiB5MT0iMTAlIiB4Mj0iOTAlIiB5Mj0iOTAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzAwRTVDMyIgLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI0NSUiIHN0b3AtY29sb3I9IiMwMDk1RDkiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBCMjI4QyIgLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CgogICAgCiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImhhbmRzR3JhZCIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMzRkUwRDAiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iNjAlIiBzdG9wLWNvbG9yPSIjMUU4OEU1IiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMxNTQ1QjMiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KCiAgCiAgCgogIAogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwLCAyMikiPgogICAgCiAgICA8cGF0aCBkPSJNIDQyIDEzMCAKICAgICAgICAgICAgIEMgMzAgODUsIDY1IDM1LCAxMTggMzIgCiAgICAgICAgICAgICBDIDE0NSAzMCwgMTcwIDQwLCAxODggNTYgCiAgICAgICAgICAgICBMIDE5OCA0NCAKICAgICAgICAgICAgIEwgMjA0IDgyIAogICAgICAgICAgICAgTCAxNjUgNzggCiAgICAgICAgICAgICBMIDE3NCA2OCAKICAgICAgICAgICAgIEMgMTU5IDU1LCAxMzggNDgsIDExOCA1MCAKICAgICAgICAgICAgIEMgNzggNTMsIDUyIDg4LCA2MCAxMjQgWiIgZmlsbD0idXJsKCNpY29uR3JhZCkiIC8+CgogICAgCiAgICA8cGF0aCBkPSJNIDIwNiAxMDUgCiAgICAgICAgICAgICBDIDIxOCAxNTIsIDE4MiAyMDIsIDEyOCAyMDUgCiAgICAgICAgICAgICBDIDEwMCAyMDcsIDc0IDE5NiwgNTYgMTc5IAogICAgICAgICAgICAgTCA0NiAxOTEgCiAgICAgICAgICAgICBMIDQwIDE1MyAKICAgICAgICAgICAgIEwgNzkgMTU3IAogICAgICAgICAgICAgTCA3MCAxNjcgCiAgICAgICAgICAgICBDIDg1IDE4MCwgMTA2IDE4NywgMTI3IDE4NSAKICAgICAgICAgICAgIEMgMTY3IDE4MiwgMTk0IDE0NywgMTg2IDExMCBaIiBmaWxsPSJ1cmwoI2ljb25HcmFkKSIgLz4KCiAgICAKICAgIDxnIGZpbGw9InVybCgjaGFuZHNHcmFkKSI+CiAgICAgIAogICAgICA8cGF0aCBkPSJNIDE5MiA5MiBMIDE1NSA5MiBDIDE0NSA5MiwgMTM4IDg1LCAxMjggODUgQyAxMTggODUsIDEwOCA5NCwgMTAwIDEwMSBDIDk1IDEwNSwgOTggMTEyLCAxMDQgMTExIEMgMTEyIDEwOSwgMTIwIDEwMiwgMTI3IDEwMiBMIDE2NSAxNDAgQyAxNzAgMTQ1LCAxNzggMTM4LCAxNzMgMTMyIEwgMTQ2IDEwNSBMIDE5MiAxMDUgWiIgLz4KICAgICAgCiAgICAgIAogICAgICA8cGF0aCBkPSJNIDU0IDk2IEwgOTIgOTYgTCA4OCAxMDMgQyA4MyAxMTEsIDg4IDEyMSwgOTggMTIwIEMgMTA3IDExOSwgMTE1IDExMiwgMTIzIDExMiBMIDE2MiAxNTAgQyAxNjYgMTU0LCAxNjEgMTYyLCAxNTUgMTU5IEMgMTUxIDE1NywgMTQ4IDE1NCwgMTQ4IDE1NCBDIDE1MSAxNTksIDE0NSAxNjYsIDEzOSAxNjMgTCAxMzMgMTU4IEMgMTM2IDE2MywgMTMwIDE3MCwgMTI0IDE2NiBMIDExOCAxNjEgQyAxMjAgMTY2LCAxMTQgMTcyLCAxMDggMTY4IEwgNzIgMTM0IEwgNTQgMTM0IFoiIC8+CiAgICAgIAogICAgICAKICAgICAgPHJlY3QgeD0iNzQiIHk9IjE0MiIgd2lkdGg9IjExIiBoZWlnaHQ9IjE2IiByeD0iNS41IiB0cmFuc2Zvcm09InJvdGF0ZSg0MiA3OSAxNTApIiAvPgogICAgICA8cmVjdCB4PSI4MyIgeT0iMTUwIiB3aWR0aD0iMTEiIGhlaWdodD0iMTYiIHJ4PSI1LjUiIHRyYW5zZm9ybT0icm90YXRlKDQyIDg4IDE1OCkiIC8+CiAgICAgIDxyZWN0IHg9IjkyIiB5PSIxNTgiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxNiIgcng9IjUuNSIgdHJhbnNmb3JtPSJyb3RhdGUoNDIgOTcgMTY2KSIgLz4KICAgICAgPHJlY3QgeD0iMTAxIiB5PSIxNjYiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxNSIgcng9IjUuNSIgdHJhbnNmb3JtPSJyb3RhdGUoNDIgMTA2IDE3MykiIC8+CiAgICA8L2c+CiAgPC9nPgoKICAKICA8bGluZSB4MT0iMjgwIiB5MT0iNDUiIHgyPSIyODAiIHkyPSIyMzUiIHN0cm9rZT0iIzBCMjI4QyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+CgogIAogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMyMCwgNDUpIj4KICAgIAogICAgPHBhdGggZD0iTSAzODUgNjggCiAgICAgICAgICAgICBDIDQ0NSA2OCwgNDgwIDExMiwgNDYwIDE1OCAKICAgICAgICAgICAgIEMgNDQwIDIwMiwgMzc1IDIyNCwgMzE1IDIwOCAKICAgICAgICAgICAgIEMgMzY1IDIxNSwgNDIyIDE5MiwgNDQwIDE1MiAKICAgICAgICAgICAgIEMgNDU2IDExNSwgNDI4IDc2LCAzODUgNjggWiIgZmlsbD0iI0M3QzlDQyIgLz4KCiAgICAKICAgIDxwYXRoIGQ9Ik0gMTkyIDExNSAKICAgICAgICAgICAgIEMgMTgyIDE0OCwgMjI4IDE2OCwgMzA4IDE1OCAKICAgICAgICAgICAgIEMgMzkyIDE0OCwgNDY4IDEwNiwgNDYyIDc0IAogICAgICAgICAgICAgQyA0NTggNTYsIDQzNCA0OCwgNDA1IDQ5IAogICAgICAgICAgICAgQyA0MjggNTIsIDQ0NSA2MCwgNDQ3IDc0IAogICAgICAgICAgICAgQyA0NTIgMTAyLCAzODIgMTM4LCAzMDUgMTQ3IAogICAgICAgICAgICAgQyAyMzUgMTU1LCAxOTQgMTM5LCAxOTggMTE1IFoiIGZpbGw9IiMwNjEyN0EiIC8+CgogICAgCiAgICA8Y2lyY2xlIGN4PSIyOTAiIGN5PSIxNTMiIHI9IjE0IiBmaWxsPSIjMDYxMjdBIiAvPgoKICAgIAogICAgPHRleHQgeD0iMCIgeT0iNzUiIGZvbnQtZmFtaWx5PSImIzM5O1NlZ29lIFVJJiMzOTssICYjMzk7VHJlYnVjaGV0IE1TJiMzOTssICYjMzk7SGVsdmV0aWNhIE5ldWUmIzM5OywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNjIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSItMSIgZmlsbD0iIzA2MTI3QSI+UC5JLiBDb25zdWx0aW5nPC90ZXh0PgoKICAgIAogICAgPHRleHQgeD0iODAiIHk9IjExNCIgZm9udC1mYW1pbHk9IiYjMzk7U2Vnb2UgVUkmIzM5OywgJiMzOTtIZWx2ZXRpY2EgTmV1ZSYjMzk7LCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNSIgZm9udC13ZWlnaHQ9IjUwMCIgbGV0dGVyLXNwYWNpbmc9IjciIGZpbGw9IiMwMDY2QjIiPkZSRUUgTUlORDwvdGV4dD4KICA8L2c+Cjwvc3ZnPg==" alt="P.I. Consulting Free Mind" class="h-8 w-auto object-contain">
+        <span class="font-body text-body-sm text-light-primary bg-light-surface-container-lowest/90 px-gutter-md py-gutter-xs rounded-full">Portafolio Estratégico · 4 y 5</span>
+      </footer>
+    </section>
+
+    <!-- SLIDE 5: PRESENCIA Y ENTREGABLES CORPORATIVOS -->
+    <section class="relative w-full min-h-[720px] rounded-xl bg-light-surface-bright shadow-lg overflow-hidden border border-light-outline-variant/40 flex flex-col justify-between p-gutter-xl">
+      <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 1280 720" preserveAspectRatio="none" aria-hidden="true">
+        <polygon points="0,0 1280,0 1280,140 0,210" class="fill-light-surface-container-low"></polygon>
+        <polygon points="0,195 1280,125 1280,145 0,215" class="fill-light-primary"></polygon>
+        <polygon points="0,222 1280,152 1280,162 0,232" class="fill-light-outline-variant"></polygon>
+      </svg>
+
+      <header class="relative z-10 flex items-center justify-between">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="inline-flex self-start px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">
+            ENTREGABLES Y PRESENCIA
+          </span>
+          <h2 class="font-headline text-headline-lg text-light-primary">
+            Respaldo ejecutivo en cada proyecto
+          </h2>
+        </div>
+        <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">05 / 06</span>
+      </header>
+
+      <div class="relative z-10 grid grid-cols-3 gap-gutter-lg my-auto py-gutter-md">
+        <div class="p-gutter-sm rounded-xl bg-light-surface-container-lowest/90 border border-light-outline-variant/50 shadow-md flex flex-col gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrABqEXxenhKqv-s4IIeIxQ_JRETy7GqgjHPHsWfFZ4p6loO68MswfwrK_nXe3W_ZTVK0XSc05QJ23uHmygKFGe3vj1nDJjloSgKAX0yQ0KHfe_Jk-Z18zFjqwq78_tQYiv0BSg7MMAqU2B5_HGEtQ0yYEBHOSVllLzCaphpfN1Z0UvpmOeLj4O_fj46KdAUZdnkDToRxDdsVHtO18p0Cz02CL5Na9877PTHkkqQoMZYnrKzXmFzLE4Ow_U" alt="Reportes de estrategia e identidad corporativa" class="w-full h-60 object-cover rounded-lg">
+          <div class="px-gutter-sm pb-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-primary">Reportes Estratégicos</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Documentación ejecutiva con indicadores claros de avance.</p>
+          </div>
+        </div>
+
+        <div class="p-gutter-sm rounded-xl bg-light-surface-container-lowest/90 border border-light-outline-variant/50 shadow-md flex flex-col gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7Q3RGJhKEm9qhvark91BWKZToJ_TLaI_2RRJJkiQMlnR2BZu8poZFGtk4_eXrKeNssv3k3sw9O9ns1Tqo5h_NgEFcKmX7FvMRx82wKPdaM5f08T4_TMVCypFei74bbs8HwBeQtj78LMQZn16eODL--oQ2jJLImubnKSRrrEPF9xwDv6dKa8NWsSlTk2IvwfXEUQp4ggZaTZcgijAFWtmOvl5DDaCngoHvII42I8B16a6SaSWc4jLxrA" alt="Tableros de seguimiento y análisis" class="w-full h-60 object-cover rounded-lg">
+          <div class="px-gutter-sm pb-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-primary">Análisis de Desempeño</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Métricas de productividad, capacitación y protección legal.</p>
+          </div>
+        </div>
+
+        <div class="p-gutter-sm rounded-xl bg-light-surface-container-lowest/90 border border-light-outline-variant/50 shadow-md flex flex-col gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyfKH_YedX1kYKfjIEBVn0l2YEZeFo4s0Of9HRzSFn5NX7VyuCjmh-f3QbGlLC8mVKMJ85nnEkw25r0f_bUAJqkW45hBsceL9J8v07h1uPJ2Wyq0EojJNJXTohD_-4apTg_lX2ndg_reQfbNLjNed0IO8Zj6uLCLI9IvdYOX3Ajy6_7Rcr0fWqPjpyo_Q94jrYjzLfiuLZdScRYxZrWoRaNJoi_0F-g_x1KwuT6AdnjvwddknzDX5pXA" alt="Mesas de vinculación y consultoría" class="w-full h-60 object-cover rounded-lg">
+          <div class="px-gutter-sm pb-gutter-xs">
+            <h3 class="font-title text-title-lg text-light-primary">Acompañamiento Directivo</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Sesiones presenciales y vinculación interinstitucional.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="relative z-10 flex items-center justify-between pt-gutter-sm">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4ODAgMjgwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8ZGVmcz4KICAgIAogICAgPGxpbmVhckdyYWRpZW50IGlkPSJpY29uR3JhZCIgeDE9IjAlIiB5MT0iMTAlIiB4Mj0iOTAlIiB5Mj0iOTAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzAwRTVDMyIgLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI0NSUiIHN0b3AtY29sb3I9IiMwMDk1RDkiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBCMjI4QyIgLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CgogICAgCiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImhhbmRzR3JhZCIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMzRkUwRDAiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iNjAlIiBzdG9wLWNvbG9yPSIjMUU4OEU1IiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMxNTQ1QjMiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KCiAgCiAgCgogIAogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwLCAyMikiPgogICAgCiAgICA8cGF0aCBkPSJNIDQyIDEzMCAKICAgICAgICAgICAgIEMgMzAgODUsIDY1IDM1LCAxMTggMzIgCiAgICAgICAgICAgICBDIDE0NSAzMCwgMTcwIDQwLCAxODggNTYgCiAgICAgICAgICAgICBMIDE5OCA0NCAKICAgICAgICAgICAgIEwgMjA0IDgyIAogICAgICAgICAgICAgTCAxNjUgNzggCiAgICAgICAgICAgICBMIDE3NCA2OCAKICAgICAgICAgICAgIEMgMTU5IDU1LCAxMzggNDgsIDExOCA1MCAKICAgICAgICAgICAgIEMgNzggNTMsIDUyIDg4LCA2MCAxMjQgWiIgZmlsbD0idXJsKCNpY29uR3JhZCkiIC8+CgogICAgCiAgICA8cGF0aCBkPSJNIDIwNiAxMDUgCiAgICAgICAgICAgICBDIDIxOCAxNTIsIDE4MiAyMDIsIDEyOCAyMDUgCiAgICAgICAgICAgICBDIDEwMCAyMDcsIDc0IDE5NiwgNTYgMTc5IAogICAgICAgICAgICAgTCA0NiAxOTEgCiAgICAgICAgICAgICBMIDQwIDE1MyAKICAgICAgICAgICAgIEwgNzkgMTU3IAogICAgICAgICAgICAgTCA3MCAxNjcgCiAgICAgICAgICAgICBDIDg1IDE4MCwgMTA2IDE4NywgMTI3IDE4NSAKICAgICAgICAgICAgIEMgMTY3IDE4MiwgMTk0IDE0NywgMTg2IDExMCBaIiBmaWxsPSJ1cmwoI2ljb25HcmFkKSIgLz4KCiAgICAKICAgIDxnIGZpbGw9InVybCgjaGFuZHNHcmFkKSI+CiAgICAgIAogICAgICA8cGF0aCBkPSJNIDE5MiA5MiBMIDE1NSA5MiBDIDE0NSA5MiwgMTM4IDg1LCAxMjggODUgQyAxMTggODUsIDEwOCA5NCwgMTAwIDEwMSBDIDk1IDEwNSwgOTggMTEyLCAxMDQgMTExIEMgMTEyIDEwOSwgMTIwIDEwMiwgMTI3IDEwMiBMIDE2NSAxNDAgQyAxNzAgMTQ1LCAxNzggMTM4LCAxNzMgMTMyIEwgMTQ2IDEwNSBMIDE5MiAxMDUgWiIgLz4KICAgICAgCiAgICAgIAogICAgICA8cGF0aCBkPSJNIDU0IDk2IEwgOTIgOTYgTCA4OCAxMDMgQyA4MyAxMTEsIDg4IDEyMSwgOTggMTIwIEMgMTA3IDExOSwgMTE1IDExMiwgMTIzIDExMiBMIDE2MiAxNTAgQyAxNjYgMTU0LCAxNjEgMTYyLCAxNTUgMTU5IEMgMTUxIDE1NywgMTQ4IDE1NCwgMTQ4IDE1NCBDIDE1MSAxNTksIDE0NSAxNjYsIDEzOSAxNjMgTCAxMzMgMTU4IEMgMTM2IDE2MywgMTMwIDE3MCwgMTI0IDE2NiBMIDExOCAxNjEgQyAxMjAgMTY2LCAxMTQgMTcyLCAxMDggMTY4IEwgNzIgMTM0IEwgNTQgMTM0IFoiIC8+CiAgICAgIAogICAgICAKICAgICAgPHJlY3QgeD0iNzQiIHk9IjE0MiIgd2lkdGg9IjExIiBoZWlnaHQ9IjE2IiByeD0iNS41IiB0cmFuc2Zvcm09InJvdGF0ZSg0MiA3OSAxNTApIiAvPgogICAgICA8cmVjdCB4PSI4MyIgeT0iMTUwIiB3aWR0aD0iMTEiIGhlaWdodD0iMTYiIHJ4PSI1LjUiIHRyYW5zZm9ybT0icm90YXRlKDQyIDg4IDE1OCkiIC8+CiAgICAgIDxyZWN0IHg9IjkyIiB5PSIxNTgiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxNiIgcng9IjUuNSIgdHJhbnNmb3JtPSJyb3RhdGUoNDIgOTcgMTY2KSIgLz4KICAgICAgPHJlY3QgeD0iMTAxIiB5PSIxNjYiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxNSIgcng9IjUuNSIgdHJhbnNmb3JtPSJyb3RhdGUoNDIgMTA2IDE3MykiIC8+CiAgICA8L2c+CiAgPC9nPgoKICAKICA8bGluZSB4MT0iMjgwIiB5MT0iNDUiIHgyPSIyODAiIHkyPSIyMzUiIHN0cm9rZT0iIzBCMjI4QyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+CgogIAogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMyMCwgNDUpIj4KICAgIAogICAgPHBhdGggZD0iTSAzODUgNjggCiAgICAgICAgICAgICBDIDQ0NSA2OCwgNDgwIDExMiwgNDYwIDE1OCAKICAgICAgICAgICAgIEMgNDQwIDIwMiwgMzc1IDIyNCwgMzE1IDIwOCAKICAgICAgICAgICAgIEMgMzY1IDIxNSwgNDIyIDE5MiwgNDQwIDE1MiAKICAgICAgICAgICAgIEMgNDU2IDExNSwgNDI4IDc2LCAzODUgNjggWiIgZmlsbD0iI0M3QzlDQyIgLz4KCiAgICAKICAgIDxwYXRoIGQ9Ik0gMTkyIDExNSAKICAgICAgICAgICAgIEMgMTgyIDE0OCwgMjI4IDE2OCwgMzA4IDE1OCAKICAgICAgICAgICAgIEMgMzkyIDE0OCwgNDY4IDEwNiwgNDYyIDc0IAogICAgICAgICAgICAgQyA0NTggNTYsIDQzNCA0OCwgNDA1IDQ5IAogICAgICAgICAgICAgQyA0MjggNTIsIDQ0NSA2MCwgNDQ3IDc0IAogICAgICAgICAgICAgQyA0NTIgMTAyLCAzODIgMTM4LCAzMDUgMTQ3IAogICAgICAgICAgICAgQyAyMzUgMTU1LCAxOTQgMTM5LCAxOTggMTE1IFoiIGZpbGw9IiMwNjEyN0EiIC8+CgogICAgCiAgICA8Y2lyY2xlIGN4PSIyOTAiIGN5PSIxNTMiIHI9IjE0IiBmaWxsPSIjMDYxMjdBIiAvPgoKICAgIAogICAgPHRleHQgeD0iMCIgeT0iNzUiIGZvbnQtZmFtaWx5PSImIzM5O1NlZ29lIFVJJiMzOTssICYjMzk7VHJlYnVjaGV0IE1TJiMzOTssICYjMzk7SGVsdmV0aWNhIE5ldWUmIzM5OywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNjIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSItMSIgZmlsbD0iIzA2MTI3QSI+UC5JLiBDb25zdWx0aW5nPC90ZXh0PgoKICAgIAogICAgPHRleHQgeD0iODAiIHk9IjExNCIgZm9udC1mYW1pbHk9IiYjMzk7U2Vnb2UgVUkmIzM5OywgJiMzOTtIZWx2ZXRpY2EgTmV1ZSYjMzk7LCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNSIgZm9udC13ZWlnaHQ9IjUwMCIgbGV0dGVyLXNwYWNpbmc9IjciIGZpbGw9IiMwMDY2QjIiPkZSRUUgTUlORDwvdGV4dD4KICA8L2c+Cjwvc3ZnPg==" alt="P.I. Consulting Free Mind" class="h-8 w-auto object-contain">
+        <span class="font-body text-body-sm text-light-on-surface-variant">P.I. Consulting — Free Mind</span>
+      </footer>
+    </section>
+
+    <!-- SLIDE 6: CONTACTO -->
+    <section class="relative w-full min-h-[720px] rounded-xl bg-light-surface-bright shadow-lg overflow-hidden border border-light-outline-variant/40 flex flex-col justify-between p-gutter-xl">
+      <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 1280 720" preserveAspectRatio="none" aria-hidden="true">
+        <polygon points="820,0 1280,0 1280,720 640,720" class="fill-light-primary"></polygon>
+        <polygon points="770,0 805,0 625,720 590,720" class="fill-light-outline-variant"></polygon>
+        <polygon points="740,0 755,0 575,720 560,720" class="fill-light-primary-container"></polygon>
+      </svg>
+
+      <header class="relative z-10 flex items-center justify-between">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4ODAgMjgwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8ZGVmcz4KICAgIAogICAgPGxpbmVhckdyYWRpZW50IGlkPSJpY29uR3JhZCIgeDE9IjAlIiB5MT0iMTAlIiB4Mj0iOTAlIiB5Mj0iOTAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzAwRTVDMyIgLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI0NSUiIHN0b3AtY29sb3I9IiMwMDk1RDkiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBCMjI4QyIgLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CgogICAgCiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImhhbmRzR3JhZCIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMzRkUwRDAiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iNjAlIiBzdG9wLWNvbG9yPSIjMUU4OEU1IiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMxNTQ1QjMiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KCiAgCiAgCgogIAogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwLCAyMikiPgogICAgCiAgICA8cGF0aCBkPSJNIDQyIDEzMCAKICAgICAgICAgICAgIEMgMzAgODUsIDY1IDM1LCAxMTggMzIgCiAgICAgICAgICAgICBDIDE0NSAzMCwgMTcwIDQwLCAxODggNTYgCiAgICAgICAgICAgICBMIDE5OCA0NCAKICAgICAgICAgICAgIEwgMjA0IDgyIAogICAgICAgICAgICAgTCAxNjUgNzggCiAgICAgICAgICAgICBMIDE3NCA2OCAKICAgICAgICAgICAgIEMgMTU5IDU1LCAxMzggNDgsIDExOCA1MCAKICAgICAgICAgICAgIEMgNzggNTMsIDUyIDg4LCA2MCAxMjQgWiIgZmlsbD0idXJsKCNpY29uR3JhZCkiIC8+CgogICAgCiAgICA8cGF0aCBkPSJNIDIwNiAxMDUgCiAgICAgICAgICAgICBDIDIxOCAxNTIsIDE4MiAyMDIsIDEyOCAyMDUgCiAgICAgICAgICAgICBDIDEwMCAyMDcsIDc0IDE5NiwgNTYgMTc5IAogICAgICAgICAgICAgTCA0NiAxOTEgCiAgICAgICAgICAgICBMIDQwIDE1MyAKICAgICAgICAgICAgIEwgNzkgMTU3IAogICAgICAgICAgICAgTCA3MCAxNjcgCiAgICAgICAgICAgICBDIDg1IDE4MCwgMTA2IDE4NywgMTI3IDE4NSAKICAgICAgICAgICAgIEMgMTY3IDE4MiwgMTk0IDE0NywgMTg2IDExMCBaIiBmaWxsPSJ1cmwoI2ljb25HcmFkKSIgLz4KCiAgICAKICAgIDxnIGZpbGw9InVybCgjaGFuZHNHcmFkKSI+CiAgICAgIAogICAgICA8cGF0aCBkPSJNIDE5MiA5MiBMIDE1NSA5MiBDIDE0NSA5MiwgMTM4IDg1LCAxMjggODUgQyAxMTggODUsIDEwOCA5NCwgMTAwIDEwMSBDIDk1IDEwNSwgOTggMTEyLCAxMDQgMTExIEMgMTEyIDEwOSwgMTIwIDEwMiwgMTI3IDEwMiBMIDE2NSAxNDAgQyAxNzAgMTQ1LCAxNzggMTM4LCAxNzMgMTMyIEwgMTQ2IDEwNSBMIDE5MiAxMDUgWiIgLz4KICAgICAgCiAgICAgIAogICAgICA8cGF0aCBkPSJNIDU0IDk2IEwgOTIgOTYgTCA4OCAxMDMgQyA4MyAxMTEsIDg4IDEyMSwgOTggMTIwIEMgMTA3IDExOSwgMTE1IDExMiwgMTIzIDExMiBMIDE2MiAxNTAgQyAxNjYgMTU0LCAxNjEgMTYyLCAxNTUgMTU5IEMgMTUxIDE1NywgMTQ4IDE1NCwgMTQ4IDE1NCBDIDE1MSAxNTksIDE0NSAxNjYsIDEzOSAxNjMgTCAxMzMgMTU4IEMgMTM2IDE2MywgMTMwIDE3MCwgMTI0IDE2NiBMIDExOCAxNjEgQyAxMjAgMTY2LCAxMTQgMTcyLCAxMDggMTY4IEwgNzIgMTM0IEwgNTQgMTM0IFoiIC8+CiAgICAgIAogICAgICAKICAgICAgPHJlY3QgeD0iNzQiIHk9IjE0MiIgd2lkdGg9IjExIiBoZWlnaHQ9IjE2IiByeD0iNS41IiB0cmFuc2Zvcm09InJvdGF0ZSg0MiA3OSAxNTApIiAvPgogICAgICA8cmVjdCB4PSI4MyIgeT0iMTUwIiB3aWR0aD0iMTEiIGhlaWdodD0iMTYiIHJ4PSI1LjUiIHRyYW5zZm9ybT0icm90YXRlKDQyIDg4IDE1OCkiIC8+CiAgICAgIDxyZWN0IHg9IjkyIiB5PSIxNTgiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxNiIgcng9IjUuNSIgdHJhbnNmb3JtPSJyb3RhdGUoNDIgOTcgMTY2KSIgLz4KICAgICAgPHJlY3QgeD0iMTAxIiB5PSIxNjYiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxNSIgcng9IjUuNSIgdHJhbnNmb3JtPSJyb3RhdGUoNDIgMTA2IDE3MykiIC8+CiAgICA8L2c+CiAgPC9nPgoKICAKICA8bGluZSB4MT0iMjgwIiB5MT0iNDUiIHgyPSIyODAiIHkyPSIyMzUiIHN0cm9rZT0iIzBCMjI4QyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+CgogIAogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMyMCwgNDUpIj4KICAgIAogICAgPHBhdGggZD0iTSAzODUgNjggCiAgICAgICAgICAgICBDIDQ0NSA2OCwgNDgwIDExMiwgNDYwIDE1OCAKICAgICAgICAgICAgIEMgNDQwIDIwMiwgMzc1IDIyNCwgMzE1IDIwOCAKICAgICAgICAgICAgIEMgMzY1IDIxNSwgNDIyIDE5MiwgNDQwIDE1MiAKICAgICAgICAgICAgIEMgNDU2IDExNSwgNDI4IDc2LCAzODUgNjggWiIgZmlsbD0iI0M3QzlDQyIgLz4KCiAgICAKICAgIDxwYXRoIGQ9Ik0gMTkyIDExNSAKICAgICAgICAgICAgIEMgMTgyIDE0OCwgMjI4IDE2OCwgMzA4IDE1OCAKICAgICAgICAgICAgIEMgMzkyIDE0OCwgNDY4IDEwNiwgNDYyIDc0IAogICAgICAgICAgICAgQyA0NTggNTYsIDQzNCA0OCwgNDA1IDQ5IAogICAgICAgICAgICAgQyA0MjggNTIsIDQ0NSA2MCwgNDQ3IDc0IAogICAgICAgICAgICAgQyA0NTIgMTAyLCAzODIgMTM4LCAzMDUgMTQ3IAogICAgICAgICAgICAgQyAyMzUgMTU1LCAxOTQgMTM5LCAxOTggMTE1IFoiIGZpbGw9IiMwNjEyN0EiIC8+CgogICAgCiAgICA8Y2lyY2xlIGN4PSIyOTAiIGN5PSIxNTMiIHI9IjE0IiBmaWxsPSIjMDYxMjdBIiAvPgoKICAgIAogICAgPHRleHQgeD0iMCIgeT0iNzUiIGZvbnQtZmFtaWx5PSImIzM5O1NlZ29lIFVJJiMzOTssICYjMzk7VHJlYnVjaGV0IE1TJiMzOTssICYjMzk7SGVsdmV0aWNhIE5ldWUmIzM5OywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNjIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSItMSIgZmlsbD0iIzA2MTI3QSI+UC5JLiBDb25zdWx0aW5nPC90ZXh0PgoKICAgIAogICAgPHRleHQgeD0iODAiIHk9IjExNCIgZm9udC1mYW1pbHk9IiYjMzk7U2Vnb2UgVUkmIzM5OywgJiMzOTtIZWx2ZXRpY2EgTmV1ZSYjMzk7LCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNSIgZm9udC13ZWlnaHQ9IjUwMCIgbGV0dGVyLXNwYWNpbmc9IjciIGZpbGw9IiMwMDY2QjIiPkZSRUUgTUlORDwvdGV4dD4KICA8L2c+Cjwvc3ZnPg==" alt="P.I. Consulting Free Mind" class="h-12 w-auto object-contain">
+        <span class="font-label text-label-sm text-light-on-primary tabular-nums">06 / 06</span>
+      </header>
+
+      <div class="relative z-10 grid grid-cols-12 gap-gutter-xl items-center my-auto">
+        <div class="col-span-6 flex flex-col items-start gap-gutter-lg pr-gutter-xl">
+          <span class="inline-flex px-gutter-md py-gutter-xs rounded-full bg-light-primary/10 border border-light-primary/20 text-light-primary font-label text-label-sm">
+            CONTACTO DIRECTO
+          </span>
+          <h2 class="font-display text-display-lg text-light-primary text-balance">
+            Impulsemos tu próximo proyecto
+          </h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-md text-pretty">
+            Agenda una conversación inicial para diagnosticar tus necesidades de mejora productiva, formación, competencias, vinculación o propiedad intelectual.
+          </p>
+          <a href="mailto:juliorodriguezenator@gmail.com" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-cta-orange text-light-on-primary shadow-md hover:bg-cta-orange-hover transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+            <span class="font-label text-label-lg">Enviar mensaje</span>
+          </a>
+        </div>
+
+        <div class="col-span-6 pl-gutter-xl">
+          <div class="p-gutter-xl rounded-xl bg-light-surface-container-lowest/95 backdrop-blur-xl shadow-xl flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-gutter-md">
+              <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMjAgMjIwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjIyMCI+DQogIDxkZWZzPg0KICAgIA0KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iaWNvbkdyYWQiIHgxPSIwJSIgeTE9IjEwJSIgeDI9IjkwJSIgeTI9IjkwJSI+DQogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMDBFNUMzIiAvPg0KICAgICAgPHN0b3Agb2Zmc2V0PSI0NSUiIHN0b3AtY29sb3I9IiMwMDk1RDkiIC8+DQogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwQjIyOEMiIC8+DQogICAgPC9saW5lYXJHcmFkaWVudD4NCg0KICAgIA0KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iaGFuZHNHcmFkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4NCiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMzRkUwRDAiIC8+DQogICAgICA8c3RvcCBvZmZzZXQ9IjYwJSIgc3RvcC1jb2xvcj0iIzFFODhFNSIgLz4NCiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzE1NDVCMyIgLz4NCiAgICA8L2xpbmVhckdyYWRpZW50Pg0KICA8L2RlZnM+DQoNCiAgDQogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0xMywgLTgpIj4NCiAgICANCiAgICA8cGF0aCBkPSJNIDQyIDEzMCANCiAgICAgICAgICAgICBDIDMwIDg1LCA2NSAzNSwgMTE4IDMyIA0KICAgICAgICAgICAgIEMgMTQ1IDMwLCAxNzAgNDAsIDE4OCA1NiANCiAgICAgICAgICAgICBMIDE5OCA0NCANCiAgICAgICAgICAgICBMIDIwNCA4MiANCiAgICAgICAgICAgICBMIDE2NSA3OCANCiAgICAgICAgICAgICBMIDE3NCA2OCANCiAgICAgICAgICAgICBDIDE1OSA1NSwgMTM4IDQ4LCAxMTggNTAgDQogICAgICAgICAgICAgQyA3OCA1MywgNTIgODgsIDYwIDEyNCBaIiBmaWxsPSJ1cmwoI2ljb25HcmFkKSIgLz4NCg0KICAgIA0KICAgIDxwYXRoIGQ9Ik0gMjA2IDEwNSANCiAgICAgICAgICAgICBDIDIxOCAxNTIsIDE4MiAyMDIsIDEyOCAyMDUgDQogICAgICAgICAgICAgQyAxMDAgMjA3LCA3NCAxOTYsIDU2IDE3OSANCiAgICAgICAgICAgICBMIDQ2IDE5MSANCiAgICAgICAgICAgICBMIDQwIDE1MyANCiAgICAgICAgICAgICBMIDc5IDE1NyANCiAgICAgICAgICAgICBMIDcwIDE2NyANCiAgICAgICAgICAgICBDIDg1IDE4MCwgMTA2IDE4NywgMTI3IDE4NSANCiAgICAgICAgICAgICBDIDE2NyAxODIsIDE5NCAxNDcsIDE4NiAxMTAgWiIgZmlsbD0idXJsKCNpY29uR3JhZCkiIC8+DQoNCiAgICANCiAgICA8ZyBmaWxsPSJ1cmwoI2hhbmRzR3JhZCkiPg0KICAgICAgDQogICAgICA8cGF0aCBkPSJNIDE5MiA5MiBMIDE1NSA5MiBDIDE0NSA5MiwgMTM4IDg1LCAxMjggODUgQyAxMTggODUsIDEwOCA5NCwgMTAwIDEwMSBDIDk1IDEwNSwgOTggMTEyLCAxMDQgMTExIEMgMTEyIDEwOSwgMTIwIDEwMiwgMTI3IDEwMiBMIDE2NSAxNDAgQyAxNzAgMTQ1LCAxNzggMTM4LCAxNzMgMTMyIEwgMTQ2IDEwNSBMIDE5MiAxMDUgWiIgLz4NCiAgICAgIA0KICAgICAgDQogICAgICA8cGF0aCBkPSJNIDU0IDk2IEwgOTIgOTYgTCA4OCAxMDMgQyA4MyAxMTEsIDg4IDEyMSwgOTggMTIwIEMgMTA3IDExOSwgMTE1IDExMiwgMTIzIDExMiBMIDE2MiAxNTAgQyAxNjYgMTU0LCAxNjEgMTYyLCAxNTUgMTU5IEMgMTUxIDE1NywgMTQ4IDE1NCwgMTQ4IDE1NCBDIDE1MSAxNTksIDE0NSAxNjYsIDEzOSAxNjMgTCAxMzMgMTU4IEMgMTM2IDE2MywgMTMwIDE3MCwgMTI0IDE2NiBMIDExOCAxNjEgQyAxMjAgMTY2LCAxMTQgMTcyLCAxMDggMTY4IEwgNzIgMTM0IEwgNTQgMTM0IFoiIC8+DQogICAgICANCiAgICAgIA0KICAgICAgPHJlY3QgeD0iNzQiIHk9IjE0MiIgd2lkdGg9IjExIiBoZWlnaHQ9IjE2IiByeD0iNS41IiB0cmFuc2Zvcm09InJvdGF0ZSg0MiA3OSAxNTApIiAvPg0KICAgICAgPHJlY3QgeD0iODMiIHk9IjE1MCIgd2lkdGg9IjExIiBoZWlnaHQ9IjE2IiByeD0iNS41IiB0cmFuc2Zvcm09InJvdGF0ZSg0MiA4OCAxNTgpIiAvPg0KICAgICAgPHJlY3QgeD0iOTIiIHk9IjE1OCIgd2lkdGg9IjExIiBoZWlnaHQ9IjE2IiByeD0iNS41IiB0cmFuc2Zvcm09InJvdGF0ZSg0MiA5NyAxNjYpIiAvPg0KICAgICAgPHJlY3QgeD0iMTAxIiB5PSIxNjYiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxNSIgcng9IjUuNSIgdHJhbnNmb3JtPSJyb3RhdGUoNDIgMTA2IDE3MykiIC8+DQogICAgPC9nPg0KICA8L2c+DQo8L3N2Zz4=" alt class="w-12 h-12 shrink-0 object-contain">
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-light-primary-container">ASESOR TECNOLÓGICO EMPRESARIAL</span>
+                <h3 class="font-headline text-headline-md text-light-primary">Julio César Rodríguez Meneses</h3>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-light-outline-variant/50">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-10 h-10 rounded-full bg-light-primary/10 text-light-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">CORREO ELECTRÓNICO</span>
+                  <span class="font-body text-body-lg font-semibold text-light-primary">juliorodriguezenator@gmail.com</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-10 h-10 rounded-full bg-light-primary/10 text-light-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">TELÉFONO DIRECTO</span>
+                  <span class="font-body text-body-lg font-semibold text-light-primary tabular-nums">221 817 2035</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="relative z-10 flex items-center justify-between pt-gutter-sm">
+        <span class="font-body text-body-sm text-light-on-surface-variant">P.I. Consulting — Free Mind</span>
+        <span class="font-label text-label-sm text-light-on-primary">Gracias por su atención</span>
+      </footer>
+    </section>
+
+  </div>
+
+
+
+</body></html>
